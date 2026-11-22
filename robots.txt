@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hmt1688.github.io/saju-terms/sitemap.xml
